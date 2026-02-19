@@ -1,0 +1,27 @@
+{
+  "store": {
+    "products": [
+      {
+        "id": "001",
+        "category": "book",
+        "name": "Science Textbook",
+        "date": "2019-09-21",
+        "price": 9.99
+      },
+      {
+        "id": "002",
+        "category": "book",
+        "name": "Math Textbook",
+        "date": "2020-09-21",
+        "price": 9.99
+      },
+      {
+        "id": "003",
+        "category": "book",
+        "name": "Chinese Textbook",
+        "date": "2021-09-21",
+        "price": 11.99
+      }
+    ]
+  }
+}

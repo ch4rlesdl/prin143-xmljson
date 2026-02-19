@@ -1,0 +1,25 @@
+{
+  "student": {
+    "name": "Charles Angelo G. De Luna",
+    "id": "9999999",
+    "birthdate": "2004-04-24",
+    "enrollments": {
+      "major": [
+        {
+          "subjectname": "System Integration"
+        },
+        {
+          "subjectname": "Networking 4"
+        },
+        {
+          "subjectname": "Platform Technologies"
+        }
+      ],
+      "minor": [
+        {
+          "subjectname": "Foreign Language 2"
+        }
+      ]
+    }
+  }
+}

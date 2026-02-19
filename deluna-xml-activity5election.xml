@@ -1,0 +1,11 @@
+<!-- politician election profile -->
+
+<profile>
+    <election-id>001</election-id>
+    <date-of-creation>2026-01-01</date-of-creation>
+    <profile-info>
+        <name>John Doe</name>
+        <age>55</age>
+        <position>Senator</position>
+    </profile-info>
+</profile>

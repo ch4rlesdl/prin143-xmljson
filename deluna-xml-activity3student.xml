@@ -1,0 +1,21 @@
+<!-- student enrolled in a university -->
+
+<student>
+    <name>Charles Angelo G. De Luna</name>
+    <id>9999999</id>
+    <birthdate>2004-04-24</birthdate>
+    <enrollments>
+        <major>
+            <subjectname>System Integration</subjectname>
+        </major>
+        <major>
+            <subjectname>Networking 4</subjectname>
+        </major>
+        <major>
+            <subjectname>Platform Technologies</subjectname>
+        </major>
+        <minor>
+            <subjectname>Foreign Language 2</subjectname>
+        </minor>
+    </enrollments>
+</student>

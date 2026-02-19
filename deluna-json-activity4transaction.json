@@ -1,0 +1,11 @@
+{
+  "transaction": {
+    "id": "001",
+    "date": "2026-02-19",
+    "type": "Withdrawal",
+    "transactionInfo": {
+      "accountHolder": "Charles Angelo G. De Luna",
+      "amount": 599.99
+    }
+  }
+}

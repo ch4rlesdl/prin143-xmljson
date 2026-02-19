@@ -1,0 +1,11 @@
+{
+  "profile": {
+    "electionId": "001",
+    "dateOfCreation": "2026-01-01",
+    "profileInfo": {
+      "name": "John Doe",
+      "age": 55,
+      "position": "Senator"
+    }
+  }
+}

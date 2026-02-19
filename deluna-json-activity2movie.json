@@ -1,0 +1,24 @@
+{
+    "moviecatalogue": {
+        "genre": {
+            "category": "horror",
+            "movies": [
+                {
+                    "id": "001",
+                    "name": "Saw",
+                    "year": 2004
+                },
+                {
+                    "id": "002",
+                    "name": "The Conjuring",
+                    "year": 2013
+                },
+                {
+                    "id": "003",
+                    "name":"Insidious",
+                    "year": 2010
+                }
+            ]
+        }
+    }
+}

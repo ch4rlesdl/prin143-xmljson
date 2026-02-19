@@ -1,0 +1,21 @@
+<!-- movies listed on a platform -->
+
+<moviecatalogue>
+    <genre category ="horror">
+        <movie>
+            <id>001</id>
+            <name>Saw</name>
+            <year>2004</year>
+        </movie>
+        <movie>
+            <id>002</id>
+            <name>The Conjuring</name>
+            <year>2013</year>
+        </movie>
+        <movie>
+            <id>003</id>
+            <name>Insidious</name>
+            <year>2010</year>
+        </movie>
+    </genre>
+</moviecatalogue>

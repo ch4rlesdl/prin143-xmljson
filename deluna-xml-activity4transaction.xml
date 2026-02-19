@@ -1,0 +1,11 @@
+<!-- bank account transaction -->
+
+<transaction>
+    <id>001</id>
+    <date>2026-02-19</date>
+    <type>Withdrawal</type>
+    <transaction-info>
+        <acc-holder>Charles Angelo G. De Luna</acc-holder>
+        <amount>599.99</amount>
+    </transaction-info>
+</transaction>
